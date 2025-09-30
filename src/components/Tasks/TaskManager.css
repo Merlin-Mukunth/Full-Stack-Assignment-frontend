@@ -1,0 +1,41 @@
+.container {
+  max-width: 600px;
+  margin: 20px auto;
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+}
+.addTask {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.addTask input {
+  flex: 1;
+  padding: 8px;
+}
+.addTask button {
+  padding: 8px 12px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.taskList {
+  list-style: none;
+  padding: 0;
+}
+.taskItem {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.taskItem button {
+  margin-left: 5px;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.taskItem button:first-of-type { background: #2196f3; color: white; }
+.taskItem button:last-of-type { background: #f44336; color: white; }
